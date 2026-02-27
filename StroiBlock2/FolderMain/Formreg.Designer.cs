@@ -88,9 +88,7 @@
             this.label2.Size = new System.Drawing.Size(415, 26);
             this.label2.TabIndex = 16;
             this.label2.Text = "При создании запомните логин и пароль!";
-            // 
-            // Formreg
-            // 
+         
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(540, 482);
