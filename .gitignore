@@ -1,6 +1,23 @@
-﻿.vs/
-*.vsix
-bin/
-obj/
-Debug/
-Release/
+﻿## Visual Studio
+.vs/
+*.vsidx
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+## NuGet Packages
+packages/
+*.nupkg
+
+## Test results
+*.TestResults/
+**/TestResults/
