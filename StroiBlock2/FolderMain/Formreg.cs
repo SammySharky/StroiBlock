@@ -10,12 +10,9 @@ namespace StroiBlock2.FolderMain
     {
         private static readonly string _connectionString = @"Data Source=109.233.236.26;Initial Catalog=SBShopDB;User ID=stud;Password=123456789;Encrypt=True;TrustServerCertificate=True";
 
+        // Объявляем панели
         private Panel _centerPanel;
         private Panel _bottomPanel;
-        private TextBox _txtFullName;
-        private TextBox _txtPhoneNumber;
-        private TextBox _txtUsername;
-        private TextBox _txtPassword;
 
         private const string FullNamePlaceholder = "ФИО";
         private const string PhonePlaceholder = "Телефон";
@@ -35,18 +32,15 @@ namespace StroiBlock2.FolderMain
         public Formreg()
         {
             InitializeComponent();
-            InitializeControls();
+            InitializeCustomControls();
             SetupForm();
             SetupLayout();
             AttachEventHandlers();
         }
 
-        private void InitializeControls()
+        private void InitializeCustomControls()
         {
-            _txtFullName = new TextBox();
-            _txtPhoneNumber = new TextBox();
-            _txtUsername = new TextBox();
-            _txtPassword = new TextBox();
+            // Инициализация дополнительных контролов
             _centerPanel = new Panel();
             _bottomPanel = new Panel();
         }
@@ -54,7 +48,6 @@ namespace StroiBlock2.FolderMain
         private void SetupForm()
         {
             this.Text = "Регистрация - СтройБлок";
-            this.StartPosition = FormStartPosition.CenterScreen;
             this.Size = new Size(450, 500);
             this.Padding = new Padding(20);
             this.BackColor = AppColors.Background;
@@ -62,10 +55,14 @@ namespace StroiBlock2.FolderMain
             this.FormBorderStyle = FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.MinimizeBox = false;
+            this.StartPosition = FormStartPosition.CenterScreen;
         }
 
         private void SetupLayout()
         {
+            // Очищаем контролы, созданные дизайнером
+            this.Controls.Clear();
+
             FlowLayoutPanel mainLayoutPanel = new FlowLayoutPanel
             {
                 Dock = DockStyle.Fill,
@@ -106,62 +103,53 @@ namespace StroiBlock2.FolderMain
             _centerPanel.Height = 300;
             _centerPanel.Margin = new Padding(0, 0, 0, 10);
 
-            Control[] controls = CreateCenterPanelControls();
-            foreach (Control control in controls)
-            {
-                _centerPanel.Controls.Add(control);
-            }
+            // Настраиваем текстовые поля из дизайнера
+            ConfigureTextField(txtFullName, FullNamePlaceholder);
+            ConfigureTextField(txtPhoneNumber, PhonePlaceholder);
+            ConfigureTextField(txtUsername, LoginPlaceholder);
+            ConfigurePasswordField(txtPassword, PasswordPlaceholder);
 
-            _centerPanel.Height = controls[controls.Length - 1].Bottom + 20;
-        }
-
-        private Control[] CreateCenterPanelControls()
-        {
-            int inputWidth = _centerPanel.Width;
-            int inputHeight = 35;
+            // Позиционируем текстовые поля
+            int inputWidth = _centerPanel.Width - 40; // Отступы по бокам
             int inputMarginBottom = 15;
 
-            ConfigureTextField(_txtFullName, FullNamePlaceholder);
-            _txtFullName.Bounds = new Rectangle(
-                (_centerPanel.Width - inputWidth) / 2,
+            txtFullName.Bounds = new Rectangle(
+                20,
                 20,
                 inputWidth,
-                inputHeight);
+                35);
 
-            ConfigureTextField(_txtPhoneNumber, PhonePlaceholder);
-            _txtPhoneNumber.Bounds = new Rectangle(
-                (_centerPanel.Width - inputWidth) / 2,
-                _txtFullName.Bottom + inputMarginBottom,
+            txtPhoneNumber.Bounds = new Rectangle(
+                20,
+                txtFullName.Bottom + inputMarginBottom,
                 inputWidth,
-                inputHeight);
+                35);
 
-            ConfigureTextField(_txtUsername, LoginPlaceholder);
-            _txtUsername.Bounds = new Rectangle(
-                (_centerPanel.Width - inputWidth) / 2,
-                _txtPhoneNumber.Bottom + inputMarginBottom,
+            txtUsername.Bounds = new Rectangle(
+                20,
+                txtPhoneNumber.Bottom + inputMarginBottom,
                 inputWidth,
-                inputHeight);
+                35);
 
-            ConfigurePasswordField(_txtPassword, PasswordPlaceholder);
-            _txtPassword.Bounds = new Rectangle(
-                (_centerPanel.Width - inputWidth) / 2,
-                _txtUsername.Bottom + inputMarginBottom,
+            txtPassword.Bounds = new Rectangle(
+                20,
+                txtUsername.Bottom + inputMarginBottom,
                 inputWidth,
-                inputHeight);
+                35);
 
             Button registerButton = CreateRegisterButton(inputWidth);
             registerButton.Location = new Point(
-                (_centerPanel.Width - inputWidth) / 2,
-                _txtPassword.Bottom + inputMarginBottom + 15);
+                20,
+                txtPassword.Bottom + inputMarginBottom + 15);
 
-            return new Control[]
-            {
-                _txtFullName,
-                _txtPhoneNumber,
-                _txtUsername,
-                _txtPassword,
-                registerButton
-            };
+            // Добавляем контролы на панель
+            _centerPanel.Controls.Add(txtFullName);
+            _centerPanel.Controls.Add(txtPhoneNumber);
+            _centerPanel.Controls.Add(txtUsername);
+            _centerPanel.Controls.Add(txtPassword);
+            _centerPanel.Controls.Add(registerButton);
+
+            _centerPanel.Height = registerButton.Bottom + 20;
         }
 
         private void ConfigureBottomPanel()
@@ -183,12 +171,14 @@ namespace StroiBlock2.FolderMain
             textBox.Text = placeholder;
             textBox.TextAlign = HorizontalAlignment.Left;
             textBox.Padding = new Padding(10, 0, 0, 0);
+            textBox.Multiline = false;
         }
 
         private void ConfigurePasswordField(TextBox textBox, string placeholder)
         {
             ConfigureTextField(textBox, placeholder);
             textBox.PasswordChar = '\0';
+            textBox.UseSystemPasswordChar = false;
         }
 
         private Button CreateRegisterButton(int width)
@@ -206,7 +196,7 @@ namespace StroiBlock2.FolderMain
             };
 
             button.Click += BtnRegister_Click;
-            button.MouseEnter += (s, e) => button.BackColor = AppColors.Primary;
+            button.MouseEnter += (s, e) => button.BackColor = AppColors.PrimaryDark;
             button.MouseLeave += (s, e) => button.BackColor = AppColors.Primary;
 
             return button;
@@ -225,8 +215,11 @@ namespace StroiBlock2.FolderMain
                 AutoSize = true
             };
 
+            // Измеряем размер текста и устанавливаем размер
             Size linkSize = TextRenderer.MeasureText(linkLabel.Text, linkLabel.Font);
             linkLabel.Size = linkSize;
+
+            // Центрируем на панели
             linkLabel.Location = new Point(
                 (_bottomPanel.Width - linkLabel.Width) / 2,
                 (_bottomPanel.Height - linkLabel.Height) / 2);
@@ -238,17 +231,17 @@ namespace StroiBlock2.FolderMain
 
         private void AttachEventHandlers()
         {
-            _txtFullName.Enter += (s, e) => HandleTextBoxEnter(_txtFullName, FullNamePlaceholder, false);
-            _txtFullName.Leave += (s, e) => HandleTextBoxLeave(_txtFullName, FullNamePlaceholder, false);
+            txtFullName.Enter += (s, e) => HandleTextBoxEnter(txtFullName, FullNamePlaceholder, false);
+            txtFullName.Leave += (s, e) => HandleTextBoxLeave(txtFullName, FullNamePlaceholder, false);
 
-            _txtPhoneNumber.Enter += (s, e) => HandleTextBoxEnter(_txtPhoneNumber, PhonePlaceholder, false);
-            _txtPhoneNumber.Leave += (s, e) => HandleTextBoxLeave(_txtPhoneNumber, PhonePlaceholder, false);
+            txtPhoneNumber.Enter += (s, e) => HandleTextBoxEnter(txtPhoneNumber, PhonePlaceholder, false);
+            txtPhoneNumber.Leave += (s, e) => HandleTextBoxLeave(txtPhoneNumber, PhonePlaceholder, false);
 
-            _txtUsername.Enter += (s, e) => HandleTextBoxEnter(_txtUsername, LoginPlaceholder, false);
-            _txtUsername.Leave += (s, e) => HandleTextBoxLeave(_txtUsername, LoginPlaceholder, false);
+            txtUsername.Enter += (s, e) => HandleTextBoxEnter(txtUsername, LoginPlaceholder, false);
+            txtUsername.Leave += (s, e) => HandleTextBoxLeave(txtUsername, LoginPlaceholder, false);
 
-            _txtPassword.Enter += (s, e) => HandleTextBoxEnter(_txtPassword, PasswordPlaceholder, true);
-            _txtPassword.Leave += (s, e) => HandleTextBoxLeave(_txtPassword, PasswordPlaceholder, true);
+            txtPassword.Enter += (s, e) => HandleTextBoxEnter(txtPassword, PasswordPlaceholder, true);
+            txtPassword.Leave += (s, e) => HandleTextBoxLeave(txtPassword, PasswordPlaceholder, true);
         }
 
         private void HandleTextBoxEnter(TextBox textBox, string placeholder, bool isPassword)
@@ -259,6 +252,7 @@ namespace StroiBlock2.FolderMain
                 textBox.ForeColor = AppColors.TextNormal;
                 if (isPassword)
                 {
+                    textBox.UseSystemPasswordChar = true;
                     textBox.PasswordChar = '*';
                 }
             }
@@ -272,6 +266,7 @@ namespace StroiBlock2.FolderMain
                 textBox.ForeColor = AppColors.TextPlaceholder;
                 if (isPassword)
                 {
+                    textBox.UseSystemPasswordChar = false;
                     textBox.PasswordChar = '\0';
                 }
             }
@@ -309,10 +304,10 @@ namespace StroiBlock2.FolderMain
         {
             UserRegistrationData data = new UserRegistrationData();
 
-            data.FullName = GetTextIfNotPlaceholder(_txtFullName.Text, FullNamePlaceholder);
-            data.Phone = GetTextIfNotPlaceholder(_txtPhoneNumber.Text, PhonePlaceholder);
-            data.Username = GetTextIfNotPlaceholder(_txtUsername.Text, LoginPlaceholder);
-            data.Password = GetTextIfNotPlaceholder(_txtPassword.Text, PasswordPlaceholder);
+            data.FullName = GetTextIfNotPlaceholder(txtFullName.Text, FullNamePlaceholder);
+            data.Phone = GetTextIfNotPlaceholder(txtPhoneNumber.Text, PhonePlaceholder);
+            data.Username = GetTextIfNotPlaceholder(txtUsername.Text, LoginPlaceholder);
+            data.Password = GetTextIfNotPlaceholder(txtPassword.Text, PasswordPlaceholder);
 
             return data;
         }
@@ -401,10 +396,10 @@ namespace StroiBlock2.FolderMain
 
         private void ClearForm()
         {
-            ResetTextBox(_txtFullName, FullNamePlaceholder, false);
-            ResetTextBox(_txtPhoneNumber, PhonePlaceholder, false);
-            ResetTextBox(_txtUsername, LoginPlaceholder, false);
-            ResetTextBox(_txtPassword, PasswordPlaceholder, true);
+            ResetTextBox(txtFullName, FullNamePlaceholder, false);
+            ResetTextBox(txtPhoneNumber, PhonePlaceholder, false);
+            ResetTextBox(txtUsername, LoginPlaceholder, false);
+            ResetTextBox(txtPassword, PasswordPlaceholder, true);
         }
 
         private void ResetTextBox(TextBox textBox, string placeholder, bool isPassword)
@@ -413,13 +408,14 @@ namespace StroiBlock2.FolderMain
             textBox.ForeColor = AppColors.TextPlaceholder;
             if (isPassword)
             {
+                textBox.UseSystemPasswordChar = false;
                 textBox.PasswordChar = '\0';
             }
         }
 
         private void Formreg_Load(object sender, EventArgs e)
         {
-            this.CenterToScreen();
+            // Центрирование уже задано в SetupForm()
         }
 
         private void ShowErrorMessage(string message)

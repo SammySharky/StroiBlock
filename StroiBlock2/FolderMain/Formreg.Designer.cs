@@ -44,7 +44,7 @@
             this.txtPassword.TabIndex = 11;
             this.txtPassword.Text = "Пароль";
             this.txtPassword.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtPassword.TextChanged += new System.EventHandler(this.txtPassword_TextChanged);
+            // Удалена строка: this.txtPassword.TextChanged += new System.EventHandler(this.txtPassword_TextChanged);
             // 
             // txtUsername
             // 
@@ -55,7 +55,7 @@
             this.txtUsername.TabIndex = 10;
             this.txtUsername.Text = "Логин";
             this.txtUsername.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtUsername.TextChanged += new System.EventHandler(this.txtUsername_TextChanged);
+            // Удалена строка: this.txtUsername.TextChanged += new System.EventHandler(this.txtUsername_TextChanged);
             // 
             // txtFullName
             // 
@@ -66,7 +66,7 @@
             this.txtFullName.TabIndex = 14;
             this.txtFullName.Text = "ФИО";
             this.txtFullName.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtFullName.TextChanged += new System.EventHandler(this.txtFullName_TextChanged);
+            // Удалена строка: this.txtFullName.TextChanged += new System.EventHandler(this.txtFullName_TextChanged);
             // 
             // txtPhoneNumber
             // 
@@ -77,7 +77,7 @@
             this.txtPhoneNumber.TabIndex = 15;
             this.txtPhoneNumber.Text = "Телефон";
             this.txtPhoneNumber.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtPhoneNumber.TextChanged += new System.EventHandler(this.txtPhoneNumber_TextChanged);
+            // Удалена строка: this.txtPhoneNumber.TextChanged += new System.EventHandler(this.txtPhoneNumber_TextChanged);
             // 
             // label2
             // 
