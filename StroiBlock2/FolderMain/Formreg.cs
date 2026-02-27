@@ -429,7 +429,7 @@ namespace StroiBlock2.FolderMain
 
         private void ShowSuccessMessage(string message)
         {
-            MessageBox.Show(message, "Успех", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show(message, "Успешно", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         private void ShowWarningMessage(string message)
