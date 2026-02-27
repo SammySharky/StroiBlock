@@ -1,0 +1,6 @@
+﻿.vs/
+*.vsix
+bin/
+obj/
+Debug/
+Release/
