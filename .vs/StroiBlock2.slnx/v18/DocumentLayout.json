@@ -1,0 +1,336 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|c:\\users\\\u0437\u0441\\source\\repos\\stroiblock2\\stroiblock2\\foldermain\\formreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formreg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formadm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formadm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formmyorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formmyorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formadm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formadm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\cartmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\cartmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\cartmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\cartmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formmyorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formmyorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formmyorders.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formmyorders.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formadm.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formadm.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formmyorders.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formmyorders.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\stroiblock2\\foldermain\\formlog.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B45991E3-EFB3-4317-A151-7A647BEC1596}|StroiBlock2\\StroiBlock2.csproj|solutionrelative:stroiblock2\\foldermain\\formlog.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormMyOrders.cs",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormMyOrders.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\FormMyOrders.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormMyOrders.cs",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\FormMyOrders.cs",
+              "ViewState": "AgIAABgCAAAAAAAAAAAiwCUCAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T18:03:35.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Formadm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formadm.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\Formadm.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formadm.cs",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\Formadm.cs",
+              "ViewState": "AgIAAMcBAAAAAAAAAAAmwNsBAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T16:39:41.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Formadm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formadm.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\Formadm.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formadm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\Formadm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T22:13:27.917Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Formreg.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formreg.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\Formreg.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formreg.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\Formreg.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T21:23:19.514Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Formreg.cs",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formreg.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\Formreg.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formreg.cs",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\Formreg.cs",
+              "ViewState": "AgIAAJgBAAAAAAAAAAAwwLcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T21:23:22.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormOrder.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormOrder.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\FormOrder.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormOrder.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\FormOrder.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T15:35:32.781Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormOrder.cs",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormOrder.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\FormOrder.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormOrder.cs",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\FormOrder.cs",
+              "ViewState": "AgIAANABAAAAAAAAAAAUwOEBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T14:17:58.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CartManager.cs",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\CartManager.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\CartManager.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\CartManager.cs",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\CartManager.cs",
+              "ViewState": "AgIAABYCAAAAAAAAAAAiwCkCAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:19:36.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DataBase.cs",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\DataBase.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\DataBase.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\DataBase.cs",
+              "RelativeToolTip": "StroiBlock2\\DataBase.cs",
+              "ViewState": "AgIAAFABAAAAAAAAAAA7wF0BAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:31:34.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CartManager.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\CartManager.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\CartManager.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\CartManager.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\CartManager.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:15:23.993Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Formlog.cs",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formlog.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\Formlog.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formlog.cs",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\Formlog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T13:44:31.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Formlog.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formlog.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\Formlog.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formlog.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\Formlog.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T16:23:12.632Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormMyOrders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormMyOrders.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\FormMyOrders.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormMyOrders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\FormMyOrders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T17:44:48.851Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\Program.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\Program.cs",
+              "RelativeToolTip": "StroiBlock2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:33:50.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormMyOrders.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormMyOrders.Designer.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\FormMyOrders.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormMyOrders.Designer.cs",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\FormMyOrders.Designer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAMwDEAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T18:31:54.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Formadm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formadm.Designer.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\Formadm.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formadm.Designer.cs",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\Formadm.Designer.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAUwMcAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:38:36.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormMyOrders.resx",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormMyOrders.resx",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\FormMyOrders.resx",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormMyOrders.resx",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\FormMyOrders.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-08T18:31:59.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormOrder.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormOrder.Designer.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\FormOrder.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\FormOrder.Designer.cs",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\FormOrder.Designer.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAABRwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T15:15:08.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Formlog.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formlog.Designer.cs",
+              "RelativeDocumentMoniker": "StroiBlock2\\FolderMain\\Formlog.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0417\u0421\\source\\repos\\StroiBlock2\\StroiBlock2\\FolderMain\\Formlog.Designer.cs",
+              "RelativeToolTip": "StroiBlock2\\FolderMain\\Formlog.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:34:57.743Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
